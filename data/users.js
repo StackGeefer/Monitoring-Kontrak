@@ -59,5 +59,13 @@ window.MK_USERS = [
   "wk": "Z8gCdPm8mquvlSFQM58UyzVI5DQgqsX/Gezhk3ZqWQgeS8kXFZSxN24/awhKr0fr",
   "aiv": "8EpT2VmYCdtAu7DQ",
   "ak": "Lb7OwNzXKSBZ8p8uFDPyp42GlfAvDFawt7mELYnc9mK6yAZ8idtS41fTuqYdQ9WE"
+ },
+ {
+  "id": "c24bca238fe2aa423fef235376ad67e4b06b7d4ac438169340c119786f9befa7",
+  "name": "User_Rantau",
+  "role": "viewer",
+  "salt": "4BGamMdBwfSi6ox9KyYUbQ==",
+  "iv": "LoKj90cU5+AE5vXk",
+  "wk": "6ka8NKliha0pStPnWPyiJL/OdmX9ETAtO37cSVja/JT1J6PXDN2zfefKXCHTSCDw"
  }
 ];
